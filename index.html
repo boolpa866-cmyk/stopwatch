@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>스탑워치</title>
+
+  <!-- PWA 필수 설정 -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#121212" />
+
+  <!-- iOS Safari 전용 PWA 설정 -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="스탑워치" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>STOPWATCH</h1>
+    </header>
+
+    <section class="display-area">
+      <div id="display" class="time-display">00:00.00</div>
+    </section>
+
+    <section class="controls">
+      <button id="lapResetBtn" class="btn secondary" disabled>초기화</button>
+      <button id="startStopBtn" class="btn primary">시작</button>
+    </section>
+
+    <section class="laps-section">
+      <ul id="lapsList" class="laps-list"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
